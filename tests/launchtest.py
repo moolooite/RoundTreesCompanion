@@ -203,7 +203,9 @@ def run_server(folder, java, start):
 def run_client(profile, folder, quick_play):
     """Runs the client on a virtual display until the player is in the world, takes a
     screenshot with the HUD hidden and stops it. Returns the screenshot, or None."""
-    command = launcher.client_command(MINECRAFT, profile, folder, ['-Dmixin.debug.export=true'],
+    command = launcher.client_command(MINECRAFT, profile, folder, ['-Dmixin.debug.export=true',
+                                       # 26.4 and up skip software Vulkan drivers without this
+                                       '-Drenderpearl.vulkan.allowcpudevice=true'],
                                       ['--quickPlaySingleplayer', 'test'] if quick_play else [])
     display = ':%d' % (90 + os.getpid() % 100)
     xvfb = subprocess.Popen(['Xvfb', display, '-screen', '0', '854x480x24', '-nolisten', 'tcp'],

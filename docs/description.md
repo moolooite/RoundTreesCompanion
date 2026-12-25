@@ -13,7 +13,7 @@ It works with vanilla logs and stems and with any modded log in the `#minecraft:
 
 ## Which file do I need?
 
-- **Fabric, Quilt or NeoForge, 26.1 - 26.3**: `fabric-neoforge-26.1-26.3`
+- **Fabric, Quilt or NeoForge, 26.1 - 26.4.1**: `fabric-neoforge-26.1-26.4.1`
 - **Fabric or Quilt, 1.21.9 - 1.21.11**: `fabric-1.21.9-1.21.11`
 - **Fabric or Quilt, 1.21.4 - 1.21.8**: `fabric-1.21.4-1.21.8`
 - **Fabric or Quilt, 1.21.2 - 1.21.3**: `fabric-1.21.2-1.21.3`
@@ -33,7 +33,10 @@ It's built to be dropped into any pack and forgotten:
 
 You don't need a specific resource pack, it works with any pack that makes logs round.
 
-One known limit on 1.21.2 and newer: ladders, torches and signs drawn from a world you're not in (schematic previews, moving contraptions) may not be shifted correctly.
+Known limits:
+
+- On 1.21.2 and newer, ladders, torches and signs drawn from a world you're not in (schematic previews, moving contraptions) may not be shifted correctly.
+- On 26.4 and newer without Sodium, the game rounds the shift and ladders move about 1.1 pixels instead of 1.4. That still clears normal round logs, but not the thicker hollow logs some packs add for other mods.
 
 ## Links
 

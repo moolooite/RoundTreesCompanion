@@ -14,7 +14,7 @@ The shift is visual only. Hitboxes, placement and the world itself are untouched
 
 | Loader | Minecraft | File |
 | --- | --- | --- |
-| Fabric, Quilt, NeoForge | 26.1 - 26.3 | `fabric-neoforge-26.1-26.3` |
+| Fabric, Quilt, NeoForge | 26.1 - 26.4.1 | `fabric-neoforge-26.1-26.4.1` |
 | Fabric, Quilt | 1.21.9 - 1.21.11 | `fabric-1.21.9-1.21.11` |
 | Fabric, Quilt | 1.21.4 - 1.21.8 | `fabric-1.21.4-1.21.8` |
 | Fabric, Quilt | 1.21.2 - 1.21.3 | `fabric-1.21.2-1.21.3` |
@@ -41,7 +41,10 @@ Get them from [Modrinth](https://modrinth.com/mod/roundtreescompanion) or [Curse
 
 Works with Sodium, Embeddium and Iris. It adds no blocks, items, config or network traffic, and it only does anything while a wall sign, ladder or wall torch is being drawn, so it's safe to drop into any pack. If another mod gets in the way of one of its hooks, that part is skipped instead of crashing.
 
-One known limit on 1.21.2 and newer: ladders, torches and signs drawn from a world you're not in (schematic previews, moving contraptions) may not be shifted correctly.
+Known limits:
+
+- On 1.21.2 and newer, ladders, torches and signs drawn from a world you're not in (schematic previews, moving contraptions) may not be shifted correctly.
+- On 26.4 and newer without Sodium, the game rounds the shift and ladders move about 1.1 pixels instead of 1.4. That still clears normal round logs, but not the thicker hollow logs some packs add for other mods.
 
 ## Building
 
