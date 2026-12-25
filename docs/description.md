@@ -27,16 +27,13 @@ It's built to be dropped into any pack and forgotten:
 
 - **Client only.** Servers don't need it and it works on any server. If it ends up on a server anyway, it does nothing there.
 - **No dependencies.** No Fabric API, no libraries, no config file.
-- **Tiny.** Under 10 KB. It adds no blocks, items, packets or data, so it can't affect worlds or saves.
+- **Tiny.** Under 15 KB. It adds no blocks, items, packets or data, so it can't affect worlds or saves.
 - **Next to nothing at runtime.** No tick or frame handlers. It only does work while a wall sign, ladder or wall torch is being drawn.
 - **Plays nicely with others.** Works with Sodium, Embeddium and Iris. If another mod gets in the way of one of its hooks, that part is skipped instead of crashing.
 
 You don't need a specific resource pack, it works with any pack that makes logs round.
 
-Known limits:
-
-- On 1.21.2 and newer, ladders, torches and signs drawn from a world you're not in (schematic previews, moving contraptions) may not be shifted correctly.
-- On 26.4 and newer without Sodium, the game rounds the shift and ladders move about 1.1 pixels instead of 1.4. That still clears normal round logs, but not the thicker hollow logs some packs add for other mods.
+One known limit on 1.21.2 and newer: ladders, torches and signs drawn from a world you're not in (schematic previews, moving contraptions) may not be shifted correctly.
 
 ## Links
 

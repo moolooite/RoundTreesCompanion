@@ -42,7 +42,7 @@ The mod hooks three pieces of game code, named here as in Mojang's mappings.
 
 | Hook | Source folder | History |
 | --- | --- | --- |
-| `BlockBehaviour.BlockStateBase.getOffset` and `hasOffsetFunction` | `src/offset-*` | `hasOffsetFunction` exists since 1.19.4, `getOffset` lost its level parameter in 1.21.2. Since 26.4 the game rounds the offset to 1/15 of a block when it builds chunks (`SectionBufferBuilder.packPositionChannel`), Sodium doesn't |
+| `BlockBehaviour.BlockStateBase.getOffset` and `hasOffsetFunction` | `src/offset-*` | `hasOffsetFunction` exists since 1.19.4, `getOffset` lost its level parameter in 1.21.2. Since 26.4 the game rounds the offset to 1/15 of a block when it builds chunks (`SectionBufferBuilder.packPositionChannel`), Sodium doesn't. Ladders are drawn 1.07 pixels out instead of 1.4 because of it, so `BarkHelper` in `src/offset-26.1` measures the log's model and uses the next step, 2.13 pixels, when the bark is too thick for that |
 | The `hasOffsetFunction` check in the constructor of `BlockStateBase.Cache` | `src/main` | Unchanged since 1.19.4 |
 | The sign renderer | `src/sign-*` | `SignRenderer.render` up to 1.21.3, `AbstractSignRenderer.renderSignWithText` for 1.21.4 - 1.21.8, `AbstractSignRenderer.submit` since 1.21.9, the sign board is a block model since 26.2 |
 

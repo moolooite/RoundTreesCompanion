@@ -41,10 +41,7 @@ Get them from [Modrinth](https://modrinth.com/mod/roundtreescompanion) or [Curse
 
 Works with Sodium, Embeddium and Iris. It adds no blocks, items, config or network traffic, and it only does anything while a wall sign, ladder or wall torch is being drawn, so it's safe to drop into any pack. If another mod gets in the way of one of its hooks, that part is skipped instead of crashing.
 
-Known limits:
-
-- On 1.21.2 and newer, ladders, torches and signs drawn from a world you're not in (schematic previews, moving contraptions) may not be shifted correctly.
-- On 26.4 and newer without Sodium, the game rounds the shift and ladders move about 1.1 pixels instead of 1.4. That still clears normal round logs, but not the thicker hollow logs some packs add for other mods.
+One known limit on 1.21.2 and newer: ladders, torches and signs drawn from a world you're not in (schematic previews, moving contraptions) may not be shifted correctly.
 
 ## Building
 
