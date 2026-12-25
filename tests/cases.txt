@@ -35,4 +35,4 @@ quilt     1.21.1   0.30.2         fabric-1.18.2-1.21.1
 quilt     1.21.3   0.30.2         fabric-1.21.2-1.21.3
 quilt     1.21.8   0.30.2         fabric-1.21.4-1.21.8
 quilt     1.21.11  0.30.2         fabric-1.21.9-1.21.11
-quilt     26.4.1   0.30.2         fabric-neoforge-26.1-26.4.1
+quilt     26.3     0.30.2         fabric-neoforge-26.1-26.4.1

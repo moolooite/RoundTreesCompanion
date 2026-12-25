@@ -13,7 +13,7 @@ It works with vanilla logs and stems and with any modded log in the `#minecraft:
 
 ## Which file do I need?
 
-- **Fabric, Quilt or NeoForge, 26.1 - 26.4.1**: `fabric-neoforge-26.1-26.4.1`
+- **Fabric, Quilt or NeoForge, 26.1 - 26.4.1**: `fabric-neoforge-26.1-26.4.1` (Quilt up to 26.3, it is not out for 26.4 yet)
 - **Fabric or Quilt, 1.21.9 - 1.21.11**: `fabric-1.21.9-1.21.11`
 - **Fabric or Quilt, 1.21.4 - 1.21.8**: `fabric-1.21.4-1.21.8`
 - **Fabric or Quilt, 1.21.2 - 1.21.3**: `fabric-1.21.2-1.21.3`

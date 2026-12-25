@@ -153,7 +153,7 @@ Loaders and game versions are detected from the jar. Quilt is never detected, an
 
 ### Files
 
-`<file>` is the jar's name without `RoundTreesCompanion-<version>-` and `.jar`. NeoForge on the Forge file is for 1.20.1 only, NeoForge doesn't exist for anything older.
+`<file>` is the jar's name without `RoundTreesCompanion-<version>-` and `.jar`. NeoForge on the Forge file is for 1.20.1 only, NeoForge doesn't exist for anything older. Quilt had no release for 26.4 when 1.3.0 was made, so its highest test case is 26.3.
 
 | File | Label | Loaders | Game versions | Java |
 | --- | --- | --- | --- | --- |
