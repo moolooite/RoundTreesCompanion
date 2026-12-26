@@ -12,7 +12,9 @@ Semantic versioning. The version is `mod_version` in `gradle.properties` and now
 | Anything players or pack makers can see that stays compatible, including a new loader or Minecraft version | Minor, `1.2.0` to `1.3.0` |
 | Anything that breaks worlds, configs or mods depending on this one, including dropping a loader or Minecraft version | Major, `1.2.0` to `2.0.0` |
 
-Every release rebuilds every jar under the same version.
+The mod has one version sequence. A release takes the next number after the mod's latest one, whichever jar changed, and rebuilds every jar under it. The GitHub release has all of them. Modrinth and CurseForge only get the jars that changed, the others stay there under their older number, so a jar can skip numbers there.
+
+A jar has changed when its code, its Minecraft range or its loaders are different from the version of it on the sites. A new version number alone doesn't count.
 
 ## Jar names
 
@@ -114,7 +116,7 @@ Things that go stale or break without anything in the mod changing.
 
 ## Releases
 
-`<version>` is `mod_version` in `gradle.properties`, without a `v`. Every jar in `dist/` is uploaded to all three sites with the same changelog, the section for that version in [`CHANGELOG.md`](../CHANGELOG.md) without its heading.
+`<version>` is `mod_version` in `gradle.properties`, without a `v`. Every jar in `dist/` goes on GitHub, and only the jars that changed go on Modrinth and CurseForge, see Versioning. The changelog is the same everywhere, the section for that version in [`CHANGELOG.md`](../CHANGELOG.md) without its heading.
 
 ### GitHub
 
