@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0
+
+- Added support for Minecraft 26.4 and 26.4.1 on Fabric and NeoForge
+- The 26.1 - 26.3 jar now covers 26.1 - 26.4.1
+
 ## 1.2.0
 
 - Added Forge builds for 1.18.2 - 1.20.1

@@ -42,7 +42,7 @@ The mod hooks three pieces of game code, named here as in Mojang's mappings.
 
 | Hook | Source folder | History |
 | --- | --- | --- |
-| `BlockBehaviour.BlockStateBase.getOffset` and `hasOffsetFunction` | `src/offset-*` | `hasOffsetFunction` exists since 1.19.4, `getOffset` lost its level parameter in 1.21.2 |
+| `BlockBehaviour.BlockStateBase.getOffset` and `hasOffsetFunction` | `src/offset-*` | `hasOffsetFunction` exists since 1.19.4, `getOffset` lost its level parameter in 1.21.2. Since 26.4 the game rounds the offset to 1/15 of a block when it builds chunks (`SectionBufferBuilder.packPositionChannel`), Sodium doesn't. Ladders are drawn 1.07 pixels out instead of 1.4 because of it, so `BarkHelper` in `src/offset-26.1` measures the log's model and uses the next step, 2.13 pixels, when the bark is too thick for that |
 | The `hasOffsetFunction` check in the constructor of `BlockStateBase.Cache` | `src/main` | Unchanged since 1.19.4 |
 | The sign renderer | `src/sign-*` | `SignRenderer.render` up to 1.21.3, `AbstractSignRenderer.renderSignWithText` for 1.21.4 - 1.21.8, `AbstractSignRenderer.submit` since 1.21.9, the sign board is a block model since 26.2 |
 
@@ -74,10 +74,11 @@ It runs on Linux with Xvfb, xdotool, ImageMagick and JDK 17, 21 and 25, looked u
 | The newest Sodium and Iris for a version sometimes refuse to load together | Iris is left out of those cases |
 | ModernFix on Forge 1.18.2 opens a warning screen that swallows the menu clicks | ModernFix is left out of that case |
 | Forge 1.18 and 1.19 don't draw signs when the camera looks exactly along an axis, with or without the mod | The test world holds the camera slightly off-axis |
-| 26.3 can't open an OpenGL window on a virtual display | A Vulkan driver such as lavapipe |
+| 26.3 and newer can't open an OpenGL window on a virtual display | A Vulkan driver such as lavapipe |
+| 26.4 and newer skip Vulkan drivers that run on the CPU | The test sets the game's `renderpearl.vulkan.allowcpudevice` property |
 | NeoForge's loading window can't be created on a virtual display | The test turns it off |
 
-Not covered by the script, and checked by hand on a real machine with a round tree pack: a large modpack on each loader, and 26.3 on a real GPU.
+Not covered by the script, and checked by hand on a real machine with a round tree pack: a large modpack on each loader, and 26.3 and 26.4.1 on a real GPU.
 
 | Check | Expected |
 | --- | --- |
@@ -152,11 +153,11 @@ Loaders and game versions are detected from the jar. Quilt is never detected, an
 
 ### Files
 
-`<file>` is the jar's name without `RoundTreesCompanion-<version>-` and `.jar`. NeoForge on the Forge file is for 1.20.1 only, NeoForge doesn't exist for anything older.
+`<file>` is the jar's name without `RoundTreesCompanion-<version>-` and `.jar`. NeoForge on the Forge file is for 1.20.1 only, NeoForge doesn't exist for anything older. Quilt had no release for 26.4 when 1.3.0 was made, so its highest test case is 26.3.
 
 | File | Label | Loaders | Game versions | Java |
 | --- | --- | --- | --- | --- |
-| `fabric-neoforge-26.1-26.3` | Fabric, NeoForge 26.1 - 26.3 | Fabric, Quilt, NeoForge | 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | 25 |
+| `fabric-neoforge-26.1-26.4.1` | Fabric, NeoForge 26.1 - 26.4.1 | Fabric, Quilt, NeoForge | 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1 | 25 |
 | `fabric-1.21.9-1.21.11` | Fabric 1.21.9 - 1.21.11 | Fabric, Quilt | 1.21.9, 1.21.10, 1.21.11 | 21 |
 | `fabric-1.21.4-1.21.8` | Fabric 1.21.4 - 1.21.8 | Fabric, Quilt | 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8 | 21 |
 | `fabric-1.21.2-1.21.3` | Fabric 1.21.2 - 1.21.3 | Fabric, Quilt | 1.21.2, 1.21.3 | 21 |

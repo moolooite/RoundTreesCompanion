@@ -13,7 +13,7 @@ It works with vanilla logs and stems and with any modded log in the `#minecraft:
 
 ## Which file do I need?
 
-- **Fabric, Quilt or NeoForge, 26.1 - 26.3**: `fabric-neoforge-26.1-26.3`
+- **Fabric, Quilt or NeoForge, 26.1 - 26.4.1**: `fabric-neoforge-26.1-26.4.1` (Quilt up to 26.3, it is not out for 26.4 yet)
 - **Fabric or Quilt, 1.21.9 - 1.21.11**: `fabric-1.21.9-1.21.11`
 - **Fabric or Quilt, 1.21.4 - 1.21.8**: `fabric-1.21.4-1.21.8`
 - **Fabric or Quilt, 1.21.2 - 1.21.3**: `fabric-1.21.2-1.21.3`
@@ -27,7 +27,7 @@ It's built to be dropped into any pack and forgotten:
 
 - **Client only.** Servers don't need it and it works on any server. If it ends up on a server anyway, it does nothing there.
 - **No dependencies.** No Fabric API, no libraries, no config file.
-- **Tiny.** Under 10 KB. It adds no blocks, items, packets or data, so it can't affect worlds or saves.
+- **Tiny.** Under 15 KB. It adds no blocks, items, packets or data, so it can't affect worlds or saves.
 - **Next to nothing at runtime.** No tick or frame handlers. It only does work while a wall sign, ladder or wall torch is being drawn.
 - **Plays nicely with others.** Works with Sodium, Embeddium and Iris. If another mod gets in the way of one of its hooks, that part is skipped instead of crashing.
 
