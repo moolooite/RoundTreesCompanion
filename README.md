@@ -14,7 +14,7 @@ The shift is visual only. Hitboxes, placement and the world itself are untouched
 
 | Loader | Minecraft | File |
 | --- | --- | --- |
-| Fabric, Quilt, NeoForge | 26.1 - 26.4.1 | `fabric-neoforge-26.1-26.4.1` |
+| Fabric, Quilt, NeoForge | 26.1 - 26.3 | `fabric-neoforge-26.1-26.3` |
 | Fabric, Quilt | 1.21.9 - 1.21.11 | `fabric-1.21.9-1.21.11` |
 | Fabric, Quilt | 1.21.4 - 1.21.8 | `fabric-1.21.4-1.21.8` |
 | Fabric, Quilt | 1.21.2 - 1.21.3 | `fabric-1.21.2-1.21.3` |
@@ -22,7 +22,7 @@ The shift is visual only. Hitboxes, placement and the world itself are untouched
 | NeoForge | 1.21 - 1.21.1 | `neoforge-1.21-1.21.1` |
 | Forge | 1.18.2 - 1.20.1 | `forge-1.18.2-1.20.1` |
 
-The Forge file also works on NeoForge 1.20.1. Quilt itself is not out for 26.4 yet, so there the first file is for 26.1 - 26.3.
+The Forge file also works on NeoForge 1.20.1.
 
 Get them from [Modrinth](https://modrinth.com/mod/roundtreescompanion) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/roundtreescompanion).
 
